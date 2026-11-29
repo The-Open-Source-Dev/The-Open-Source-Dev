@@ -32,16 +32,18 @@ I build local-first apps for Windows and Android, along with reusable workflows 
   </tr>
 </table>
 
-<details>
-  <summary>Tools and activity</summary>
+## GitHub activity
 
-I use ChatGPT to work through ideas and bugs, and Codex to build, test, and ship. My reported AI usage is 2B+ tokens per month.
-
-<a href="https://gitscore.live/The-Open-Source-Dev">
+<a href="https://github.com/The-Open-Source-Dev?tab=overview">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/The-Open-Source-Dev?style=card&amp;theme=dark" />
-    <img src="https://gitscore.live/api/badge/The-Open-Source-Dev?style=card" alt="GitScore for The-Open-Source-Dev" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-dark.svg" />
+    <img src="assets/github-activity.svg" width="500" alt="Public GitHub snapshot from November 29, 2026. 24 commits, 3 public repositories, and 5 published releases." />
   </picture>
 </a>
+
+<details>
+  <summary>Tools and AI usage</summary>
+
+I use ChatGPT to work through ideas and bugs, and Codex to build, test, and ship. My reported AI usage is 2B+ tokens per month.
 
 </details>
