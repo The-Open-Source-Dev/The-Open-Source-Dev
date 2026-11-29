@@ -1,32 +1,35 @@
-<div align="center">
-  <img src="assets/developer-banner.gif" width="960" alt="The Open Source Dev. Local-first apps and AI workflows." />
-</div>
+# The Open Source Dev
 
-I build local-first apps for Windows and Android, and reusable skills for AI coding agents. I use [ChatGPT](https://chatgpt.com/) to work through ideas and bugs, and [Codex](https://openai.com/codex/) to build, test, and ship.
+I build local-first apps for Windows and Android, along with reusable workflows for AI coding agents.
 
-## Featured projects
+## Featured work
 
 ### TurboSave
 
+An open-source media downloader for Windows and Android. Choose a format and quality, save media to your device, and play it offline. The Windows app also supports batches and playlists.
+
+[Windows beta](https://github.com/The-Open-Source-Dev/TurboSave/releases/tag/desktop-v0.8.0-beta.6) · [Android build guide](https://github.com/The-Open-Source-Dev/TurboSave/tree/main/android) · [Source code](https://github.com/The-Open-Source-Dev/TurboSave)
+
 <a href="https://github.com/The-Open-Source-Dev/TurboSave">
-  <img src="assets/turbosave-card.png" width="960" alt="TurboSave for Windows and Android. Download media to your device." />
+  <img src="assets/turbosave-screenshots.png" width="880" alt="TurboSave screenshots showing the Windows download workspace and the Android home screen." />
 </a>
-
-An open-source media downloader. Choose a format and quality, save files to your device, and play them offline. The Windows app also supports batch downloads and playlist selection.
-
-[View the source](https://github.com/The-Open-Source-Dev/TurboSave) · [Windows releases](https://github.com/The-Open-Source-Dev/TurboSave/releases) · [Android build guide](https://github.com/The-Open-Source-Dev/TurboSave/tree/main/android)
 
 ### Startup Founder Skill
 
-<a href="https://github.com/The-Open-Source-Dev/startup-founder-skill">
-  <img src="assets/startup-founder-card.png" width="960" alt="Startup Founder Skill. Compare competitors, debate an idea, and choose a first experiment." />
+A free skill for researching competitors, debating startup assumptions, and deciding what to test first. It generates a PDF with pricing scenarios, a scorecard, and a real-world experiment. The setup guide covers Claude Code, Codex, Cursor, Antigravity, and GitHub Copilot.
+
+[View the skill](https://github.com/The-Open-Source-Dev/startup-founder-skill) · [Copy the install prompt](https://github.com/The-Open-Source-Dev/startup-founder-skill#install-with-one-prompt) · [Download ZIP](https://github.com/The-Open-Source-Dev/startup-founder-skill/releases/latest/download/startup-validation.zip)
+
+<a href="assets/startup-founder-report.png">
+  <img src="assets/startup-founder-report.png" width="760" alt="Excerpt from a generated startup report about a hypothetical café shift-swap app. The report labels all six buyer profiles as simulated." />
 </a>
 
-A free skill that helps you pressure-test a startup idea. It researches competitors, labels simulated buyer responses, and produces a PDF scorecard with a first experiment. The setup guide covers Claude Code, Codex, Cursor, Antigravity, and GitHub Copilot.
+*Generated report excerpt from a hypothetical café startup. Buyer responses are simulated.*
 
-[View the skill](https://github.com/The-Open-Source-Dev/startup-founder-skill) · [Copy the install prompt](https://github.com/The-Open-Source-Dev/startup-founder-skill#install-with-one-prompt) · [Download the skill ZIP](https://github.com/The-Open-Source-Dev/startup-founder-skill/releases/latest/download/startup-validation.zip)
+<details>
+  <summary>Tools and activity</summary>
 
-## GitHub activity
+I use ChatGPT to work through ideas and bugs, and Codex to build, test, and ship. My reported AI usage is 2B+ tokens per month.
 
 <a href="https://gitscore.live/The-Open-Source-Dev">
   <picture>
@@ -35,4 +38,4 @@ A free skill that helps you pressure-test a startup idea. It researches competit
   </picture>
 </a>
 
-<sub>AI usage · 2B+ tokens per month, self-reported</sub>
+</details>
