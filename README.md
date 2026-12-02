@@ -37,7 +37,7 @@ I build local-first apps for Windows and Android, along with reusable workflows 
 <a href="https://github.com/The-Open-Source-Dev?tab=overview">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-dark.svg" />
-    <img src="assets/github-activity.svg" width="500" alt="Public GitHub snapshot from November 29, 2026. 24 commits, 3 public repositories, and 5 published releases." />
+    <img src="assets/github-activity.svg" width="480" alt="Public GitHub activity card with a 14-day contribution strip, activity over the past year, and repository totals." />
   </picture>
 </a>
 

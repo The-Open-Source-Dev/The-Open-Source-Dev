@@ -1,0 +1,36 @@
+name: Refresh GitHub activity card
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-activity-card
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          fetch-depth: 0
+      - name: Generate activity cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update-github-activity.py
+      - name: Publish changes
+        run: |
+          git add assets/github-activity.svg assets/github-activity-dark.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh GitHub activity card'
+          git pull --rebase origin main
+          git push origin HEAD:main
