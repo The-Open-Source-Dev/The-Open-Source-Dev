@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="255" viewBox="0 0 480 255" role="img" aria-labelledby="title description">
 <title id="title">The Open Source Dev on GitHub</title>
-<desc id="description">Public activity over the past year and repository totals. Commits: 37; Pull requests opened: 1; Pull requests reviewed: 0; Issues opened: 0; Public repositories: 3; Published releases: 9; Stars received: 0; Forks: 0. A 14-day contribution strip ends 06 Dec 2026. Updated 06 Dec 2026 UTC.</desc>
+<desc id="description">Public activity over the past year and repository totals. Commits: 38; Pull requests opened: 1; Pull requests reviewed: 0; Issues opened: 0; Public repositories: 3; Published releases: 10; Stars received: 0; Forks: 0. A 14-day contribution strip ends 07 Dec 2026. Updated 07 Dec 2026 UTC.</desc>
 <defs><clipPath id="avatar"><circle cx="31" cy="30" r="15"/></clipPath></defs>
 <g font-family="system-ui, Segoe UI, sans-serif">
 <image x="16" y="15" width="30" height="30" clip-path="url(#avatar)" xlink:href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAEAAQAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APFbWBJFJdQfrVlIEj+6oH0FJajZCPepSaADGKKM0ZoAQ1VurjyQFA5YH8Ksk8VlXjb58ddoxQBWOWy1JVy3smmR5GOyNe57+wqO4hSA+WSTKBlvQe1AB9rnB2q5x2FTW98/mBZDkHjPpVMFg2RnPrUsETPIvBwOc0Aa4bPAGTUbTovVuaasjRtlSQ2CMir+m6AJ182bcEz9zncf6Af5xQBBaxteE7QVjX7znt/9eneVZm98towI4xn3Y+9dRIbaCHZBEtvEowAh5P1PUmucu7eC4uGbzJI37Z53fjQBn3ExurtIoxhAeg6AVVvFeS6mkIBLsTxU7J9glckl9wxnHSqrTbiTjjFAEIWRf7wq7p9td390sEBJY9T6CuhtfD6mBbmeNvLb7ig4zWvpEY0+/RbWBFdhlsDt70AUTpMenQ9d046uwyc+3pW9aW6yxxWkWQ7cyynsMdqjlh/tDV1jUert/n61em/0WIi1XEafekP8RzzigDE12ya1cxqcoOQfWudm+ZCf4l5rtvEEfnrbXEA3CWMMB6cVxt/+6YBsAngmgDN1HDwpIO9ZoV5SERST7VfunH2RV9GNS6ZtMDYADBuT60AerPbRT20WAFRE+Var2tjHbq8mf3koxn0FV7DU4JvCUauR5wQgH3HFQi8nlmt4I/mSFQZWHqaALmixqdSvpZeFVAmfbv8AyrJ8R6t5jGG3XCDgAdq17YO0t6qcZVWHv1zWJd26kNlRuFAHR3aRW2l2aN/rDAiD8hXAa5bld+6u7vVF/Z2kqnhYc/Q4rhtUle5t5t+AYv1oA5WRyV2ntV7Sc5lHbis881qaSh8qRz3IAoA//9k="/>
 <text x="54" y="29" fill="#58a6ff" font-size="18" font-weight="600" text-anchor="start">The Open Source Dev</text>
 <text x="54" y="46" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">Joined GitHub Apr 2026</text>
 <text x="464" y="28" fill="#9198a1" font-size="12" font-weight="400" text-anchor="end">Last 14 days</text>
-<rect x="256" y="35" width="13" height="13" rx="2" fill="#21262d"><title>23 Nov 2026</title></rect>
-<rect x="271" y="35" width="13" height="13" rx="2" fill="#21262d"><title>24 Nov 2026</title></rect>
-<rect x="286" y="35" width="13" height="13" rx="2" fill="#21262d"><title>25 Nov 2026</title></rect>
-<rect x="301" y="35" width="13" height="13" rx="2" fill="#21262d"><title>26 Nov 2026</title></rect>
-<rect x="316" y="35" width="13" height="13" rx="2" fill="#0e4429"><title>27 Nov 2026</title></rect>
-<rect x="331" y="35" width="13" height="13" rx="2" fill="#006d32"><title>28 Nov 2026</title></rect>
-<rect x="346" y="35" width="13" height="13" rx="2" fill="#26a641"><title>29 Nov 2026</title></rect>
-<rect x="361" y="35" width="13" height="13" rx="2" fill="#21262d"><title>30 Nov 2026</title></rect>
-<rect x="376" y="35" width="13" height="13" rx="2" fill="#21262d"><title>01 Dec 2026</title></rect>
-<rect x="391" y="35" width="13" height="13" rx="2" fill="#006d32"><title>02 Dec 2026</title></rect>
-<rect x="406" y="35" width="13" height="13" rx="2" fill="#39d353"><title>03 Dec 2026</title></rect>
-<rect x="421" y="35" width="13" height="13" rx="2" fill="#0e4429"><title>04 Dec 2026</title></rect>
-<rect x="436" y="35" width="13" height="13" rx="2" fill="#0e4429"><title>05 Dec 2026</title></rect>
-<rect x="451" y="35" width="13" height="13" rx="2" fill="#26a641"><title>06 Dec 2026</title></rect>
+<rect x="256" y="35" width="13" height="13" rx="2" fill="#21262d"><title>24 Nov 2026</title></rect>
+<rect x="271" y="35" width="13" height="13" rx="2" fill="#21262d"><title>25 Nov 2026</title></rect>
+<rect x="286" y="35" width="13" height="13" rx="2" fill="#21262d"><title>26 Nov 2026</title></rect>
+<rect x="301" y="35" width="13" height="13" rx="2" fill="#0e4429"><title>27 Nov 2026</title></rect>
+<rect x="316" y="35" width="13" height="13" rx="2" fill="#006d32"><title>28 Nov 2026</title></rect>
+<rect x="331" y="35" width="13" height="13" rx="2" fill="#26a641"><title>29 Nov 2026</title></rect>
+<rect x="346" y="35" width="13" height="13" rx="2" fill="#21262d"><title>30 Nov 2026</title></rect>
+<rect x="361" y="35" width="13" height="13" rx="2" fill="#21262d"><title>01 Dec 2026</title></rect>
+<rect x="376" y="35" width="13" height="13" rx="2" fill="#006d32"><title>02 Dec 2026</title></rect>
+<rect x="391" y="35" width="13" height="13" rx="2" fill="#39d353"><title>03 Dec 2026</title></rect>
+<rect x="406" y="35" width="13" height="13" rx="2" fill="#0e4429"><title>04 Dec 2026</title></rect>
+<rect x="421" y="35" width="13" height="13" rx="2" fill="#0e4429"><title>05 Dec 2026</title></rect>
+<rect x="436" y="35" width="13" height="13" rx="2" fill="#26a641"><title>06 Dec 2026</title></rect>
+<rect x="451" y="35" width="13" height="13" rx="2" fill="#21262d"><title>07 Dec 2026</title></rect>
 <path d="M16 65H464 M240 80V185 M16 197H464" stroke="#30363d"/>
 <text x="16" y="91" fill="#58a6ff" font-size="15" font-weight="600" text-anchor="start">Activity · past year</text>
 <text x="16" y="111" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Commits</text>
-<text x="224" y="111" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="end">37</text>
+<text x="224" y="111" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="end">38</text>
 <text x="16" y="131" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Pull requests opened</text>
 <text x="224" y="131" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="end">1</text>
 <text x="16" y="151" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Pull requests reviewed</text>
@@ -35,7 +35,7 @@
 <text x="256" y="111" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Public repositories</text>
 <text x="464" y="111" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="end">3</text>
 <text x="256" y="131" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Published releases</text>
-<text x="464" y="131" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="end">9</text>
+<text x="464" y="131" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="end">10</text>
 <text x="256" y="151" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Stars received</text>
 <text x="464" y="151" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="end">0</text>
 <text x="256" y="171" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Forks</text>
@@ -43,6 +43,6 @@
 <text x="16" y="220" fill="#f0f6fc" font-size="13" font-weight="400" text-anchor="start">0 followers</text>
 <text x="132" y="220" fill="#f0f6fc" font-size="13" font-weight="400" text-anchor="start">Following 0</text>
 <text x="16" y="242" fill="#9198a1" font-size="11" font-weight="400" text-anchor="start">Public GitHub stats</text>
-<text x="464" y="242" fill="#9198a1" font-size="11" font-weight="400" text-anchor="end">Updated 06 Dec 2026 UTC</text>
+<text x="464" y="242" fill="#9198a1" font-size="11" font-weight="400" text-anchor="end">Updated 07 Dec 2026 UTC</text>
 </g>
 </svg>
